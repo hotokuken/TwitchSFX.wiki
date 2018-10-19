@@ -108,7 +108,7 @@ Welcome to Hoto's Hideout Twitch SFX wiki! The following commands are used with 
 !rockit
 !shit
 !skullfuck
-!smokingtoomuch
+!smoketoomuch
 !somemaydie
 !someoneisgonnadie
 !sorryass
