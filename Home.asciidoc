@@ -1,6 +1,6 @@
 Welcome to Hoto's Hideout Twitch SFX wiki! The following commands are used with the chatbot in my stream!
 
-**!arnoldsfx**
+**Arnold Schwarzenegger Sound Clips**
 
 !choirboy
 !comewithme
@@ -21,7 +21,7 @@ Welcome to Hoto's Hideout Twitch SFX wiki! The following commands are used with 
 !wonderfulgame
 !youbelongtome
 
-**!hotosfx**
+**Stuff Hoto has said**
 
 !calmdown
 !carpetbomb
@@ -36,7 +36,7 @@ Welcome to Hoto's Hideout Twitch SFX wiki! The following commands are used with 
 !smackhams
 !smackhams2
 
-**!moviesfx**
+**Movie and video sound clips**
 
 !10dolla
 !6years
@@ -143,7 +143,7 @@ Welcome to Hoto's Hideout Twitch SFX wiki! The following commands are used with 
 !youwilldie
 !youwillnotlikeme
 
-**!wh40ksfx**
+**WarHammer 40K Sound Clips**
 
 !armorapproaching
 !attacking
@@ -176,7 +176,7 @@ Welcome to Hoto's Hideout Twitch SFX wiki! The following commands are used with 
 !turnandfight
 !weaklings
 
-**!musicsfx**
+**Music Clips**
 
 !bennyhill
 !goodman
