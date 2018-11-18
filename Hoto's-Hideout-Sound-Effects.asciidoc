@@ -21,20 +21,24 @@ Welcome to Hoto's Hideout https://www.twitch.tv/hotokuken[Twitch] SFX wiki! The 
 !wonderfulgame
 !youbelongtome
 
-**Stuff Hoto has said**
+**Duke Nukem Sound Clips**
 
-!calmdown
-!carpetbomb
-!correctiveaction
-!feelfree
-!flank
-!fuck
-!goodgood
-!idiot
-!jellydonut
-!poor
-!smackhams
-!smackhams2
+!bbb
+!bigguns
+!bitchgonnapay
+!diebitch
+!edisdead
+!gooddaytodie
+!gtho
+!letsrock
+!midtownexpress
+!mygunisbigger
+!pissedoff
+!pussy
+!rip
+!sexrobot
+!sob
+!wastingtime
 
 **Movie and video sound clips**
 
@@ -143,6 +147,30 @@ Welcome to Hoto's Hideout https://www.twitch.tv/hotokuken[Twitch] SFX wiki! The 
 !youwilldie
 !youwillnotlikeme
 
+**Music Clips**
+
+!bennyhill
+!goodman
+!allnight
+!sofresh
+!epicsax
+!money
+
+**Stuff Hoto has said**
+
+!calmdown
+!carpetbomb
+!correctiveaction
+!feelfree
+!flank
+!fuck
+!goodgood
+!idiot
+!jellydonut
+!poor
+!smackhams
+!smackhams2
+
 **Warhammer 40K Sound Clips**
 
 !armorapproaching
@@ -175,31 +203,3 @@ Welcome to Hoto's Hideout https://www.twitch.tv/hotokuken[Twitch] SFX wiki! The 
 !toomany
 !turnandfight
 !weaklings
-
-**Music Clips**
-
-!bennyhill
-!goodman
-!allnight
-!sofresh
-!epicsax
-!money
-
-**Duke Nukem Sound Clips**
-
-!bbb
-!bigguns
-!bitchgonnapay
-!diebitch
-!edisdead
-!gooddaytodie
-!gtho
-!letsrock
-!midtownexpress
-!mygunisbigger
-!pissedoff
-!pussy
-!rip
-!sexrobot
-!sob
-!wastingtime
