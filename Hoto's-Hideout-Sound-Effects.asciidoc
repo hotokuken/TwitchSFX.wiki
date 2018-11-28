@@ -2,8 +2,11 @@ Welcome to Hoto's Hideout https://www.twitch.tv/hotokuken[Twitch] SFX wiki! The 
 
 **Arnold Schwarzenegger Sound Clips**
 
+!asob
+!asshole
 !choirboy
 !comewithme
+!cookie
 !cromlaughs
 !crushyourenemies
 !cutiepie
@@ -14,12 +17,104 @@ Welcome to Hoto's Hideout https://www.twitch.tv/hotokuken[Twitch] SFX wiki! The 
 !erased
 !hitthespot
 !ifitbleeds
+!illbeback
 !killme
 !leaveanything
 !nipples
+!noproblemo
+!notatumor
+!scratch
 !terminator
 !wonderfulgame
 !youbelongtome
+
+**NEW - Bill Burr Sound Effects**
+
+!ehhh
+!idontknowshit
+!itsdangerous
+!really
+!zombies
+
+**NEW - Bill Paxton Sound Effects**
+
+!17days
+!allmylife
+!badass2
+!chetlaugh
+!chickenshit
+!chosenbygod
+!comminin
+!couplecansshort
+!currentevents
+!doyouhearthat
+!elevatortohell
+!foundem
+!fullofshit
+!gameover
+!imnothing
+!lifeontheline
+!littledick
+!marinecorps
+!mysquad
+!nicenight
+!phalanx
+!slippers
+!somethingmoving
+!wasntfunny
+!welcometothefuture
+!whoopie
+!workhere
+
+**NEW - Bob Ross Sound Effects**
+
+!alright
+!slapntickle
+!bigtrees
+!breakfast
+!braverytest
+!containit
+!cute
+!darkintolight
+!dontbeafraid
+!escapefromreality
+!fantastic
+!getcrazy
+!gorgeous
+!gorgeous2
+!happyaccidents
+!helpstobecrazy
+!howitsdone
+!ilikethat
+!kickedthebucket
+!letsgetcrazy
+!littlecrazy
+!mixmud
+!monstertree
+!moverivers
+!nofun
+!nopressure
+!norules
+!nothinworse
+!onemore
+!rascal
+!sneakyhuh
+!somethinglikethat
+!startrighthere
+!tapalittle
+!theretheycome
+!therewego
+!touchit
+!treeobsession
+!understatement
+!watchwatchwatch
+!weed
+!wereinbusiness
+!whattheheck
+!yeahIlike
+!yeprightthere
+!youcandoit
+!zip
 
 **Duke Nukem Sound Clips**
 
