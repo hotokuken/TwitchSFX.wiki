@@ -316,7 +316,6 @@ Welcome to Hoto's Hideout https://www.twitch.tv/hotokuken[Twitch] SFX wiki! The 
 **ROBOT CHICKEN**
 
 !11pm
-!MF
 !bathroom
 !biteface
 !biteme
@@ -341,6 +340,7 @@ Welcome to Hoto's Hideout https://www.twitch.tv/hotokuken[Twitch] SFX wiki! The 
 !imsorry
 !ivegottime
 !justperfect
+!mf
 !papapalpatine
 !partysohearty
 !rebuildit
