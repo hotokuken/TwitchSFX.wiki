@@ -28,7 +28,7 @@ Welcome to Hoto's Hideout https://www.twitch.tv/hotokuken[Twitch] SFX wiki! The 
 !wonderfulgame
 !youbelongtome
 
-**NEW - Bill Burr Sound Effects**
+**Bill Burr Sound Effects**
 
 !ehhh
 !idontknowshit
@@ -36,7 +36,7 @@ Welcome to Hoto's Hideout https://www.twitch.tv/hotokuken[Twitch] SFX wiki! The 
 !really
 !zombies
 
-**NEW - Bill Paxton Sound Effects**
+**Bill Paxton Sound Effects**
 
 !17days
 !allmylife
@@ -66,7 +66,12 @@ Welcome to Hoto's Hideout https://www.twitch.tv/hotokuken[Twitch] SFX wiki! The 
 !whoopie
 !workhere
 
-**NEW - Bob Ross Sound Effects**
+**Bob Ross Sound Effects**
+**NEW
+!doit
+!littlecritters
+!momentoftruth
+!unlimitedpower**
 
 !alright
 !slapntickle
