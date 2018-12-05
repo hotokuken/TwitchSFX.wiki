@@ -68,9 +68,9 @@ Welcome to Hoto's Hideout https://www.twitch.tv/hotokuken[Twitch] SFX wiki! The 
 
 **Bob Ross Sound Effects**
 
-**NEW Bob Ross
+**NEW Bob Ross**
 
-!doit
+**!doit
 !littlecritters
 !momentoftruth
 !unlimitedpower**
