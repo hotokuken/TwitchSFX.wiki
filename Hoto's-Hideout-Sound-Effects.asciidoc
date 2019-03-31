@@ -68,20 +68,14 @@ Welcome to Hoto's Hideout https://www.twitch.tv/hotokuken[Twitch] SFX wiki! The 
 
 **Bob Ross Sound Effects**
 
-**NEW - Bob Ross - 
-!doit
-!littlecritters
-!momentoftruth
-!unlimitedpower**
-
 !alright
-!slapntickle
 !bigtrees
 !breakfast
 !braverytest
 !containit
 !cute
 !darkintolight
+!doit
 !dontbeafraid
 !escapefromreality
 !fantastic
@@ -95,7 +89,9 @@ Welcome to Hoto's Hideout https://www.twitch.tv/hotokuken[Twitch] SFX wiki! The 
 !kickedthebucket
 !letsgetcrazy
 !littlecrazy
+!littlecritters
 !mixmud
+!momentoftruth
 !monstertree
 !moverivers
 !nofun
@@ -104,6 +100,7 @@ Welcome to Hoto's Hideout https://www.twitch.tv/hotokuken[Twitch] SFX wiki! The 
 !nothinworse
 !onemore
 !rascal
+!slapntickle
 !sneakyhuh
 !somethinglikethat
 !startrighthere
@@ -113,6 +110,7 @@ Welcome to Hoto's Hideout https://www.twitch.tv/hotokuken[Twitch] SFX wiki! The 
 !touchit
 !treeobsession
 !understatement
+!unlimitedpower
 !watchwatchwatch
 !weed
 !wereinbusiness
@@ -121,6 +119,23 @@ Welcome to Hoto's Hideout https://www.twitch.tv/hotokuken[Twitch] SFX wiki! The 
 !yeprightthere
 !youcandoit
 !zip
+
+**NEW - Dragon Ball Z**
+
+!blowntobits
+!checkyourscouter
+!danceofcheer
+!danceofjoy
+!deadoralive
+!dignity
+!impressed
+!inbred
+!ipeedalittle
+!itsbeenfun
+!lineofwork
+!myface
+!stealth
+!stupid2
 
 **Duke Nukem Sound Clips**
 
@@ -142,7 +157,7 @@ Welcome to Hoto's Hideout https://www.twitch.tv/hotokuken[Twitch] SFX wiki! The 
 !wastingtime
 !wwo
 
-**NEW - Futurama Sound Clips**
+**Futurama Sound Clips**
 
 !anotherbeer
 !bender
@@ -304,6 +319,46 @@ Welcome to Hoto's Hideout https://www.twitch.tv/hotokuken[Twitch] SFX wiki! The 
 !youwilldie
 !youwillnotlikeme
 
+**NEW - MechWarrior Online - CPT. Julias**
+
+!bigmech
+!cmon
+!consideroptions
+!cored
+!deathbyheadshot
+!dontscratchthepaint
+!dontthinkaboutit
+!ff1
+!ff2
+!ff3
+!fightasateam
+!figureitout
+!findtheenemy
+!firstthingsfirst
+!followorders
+!grandma
+!greatasset
+!headshot
+!iamgod
+!jammedup
+!legged
+!listenup
+!lookatthat
+!makeachoice
+!minimalhelp
+!offyougo
+!oneshot
+!opportunity
+!rkey1
+!rkey2
+!topmarks
+!tryagain
+!welcomemw
+!welcomemwo
+!youcandobetter
+!youlookinatme
+!youthere
+
 **Music Clips**
 
 !bennyhill
@@ -313,7 +368,7 @@ Welcome to Hoto's Hideout https://www.twitch.tv/hotokuken[Twitch] SFX wiki! The 
 !epicsax
 !money
 
-**NEW - Robot Chicken Sound Clips**
+**Robot Chicken Sound Clips**
 
 !11pm
 !bathroom
@@ -355,6 +410,29 @@ Welcome to Hoto's Hideout https://www.twitch.tv/hotokuken[Twitch] SFX wiki! The 
 !white
 !whoslaughing
 !woah
+
+**NEW - Skeletor**
+
+!atlastiwon
+!blunderingfool
+!cantstopme
+!cowards2
+!dontjuststandthere
+!feelevil
+!fightsarefun
+!fools
+!idontneed4minutes
+!imaketherules
+!morons
+!mygenius
+!mythrone
+!notnice
+!powerless
+!silence
+!stupid
+!trymypatience
+!witlessfools
+!youwanttoeat
 
 **Stuff Hoto has said**
 
