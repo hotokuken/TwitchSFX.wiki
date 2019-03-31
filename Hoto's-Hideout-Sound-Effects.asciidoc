@@ -61,6 +61,7 @@ Welcome to Hoto's Hideout https://www.twitch.tv/hotokuken[Twitch] SFX wiki! The 
 !phalanx
 !slippers
 !somethingmoving
+!tipofthesword
 !wasntfunny
 !welcometothefuture
 !whoopie
@@ -297,6 +298,7 @@ Welcome to Hoto's Hideout https://www.twitch.tv/hotokuken[Twitch] SFX wiki! The 
 !tangle
 !team
 !thebeast
+!themachine
 !themachine2
 !themesong
 !tiffany
