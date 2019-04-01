@@ -138,7 +138,7 @@ Welcome to Hoto's Hideout https://www.twitch.tv/hotokuken[Twitch] SFX wiki! The 
 !stealth
 !stupid2
 
-**Duke Nukem Sound Clips**
+**Duke Nukem Sound Clips - NEWLY ADDED SFX**
 
 !bbb
 !bigguns
@@ -222,7 +222,7 @@ Welcome to Hoto's Hideout https://www.twitch.tv/hotokuken[Twitch] SFX wiki! The 
 !youkilledmyfather
 !youreserious
 
-**Movie and video sound clips**
+**Movie and video sound clips - NEWLY ADDED SFX**
 
 !10dolla
 !6years
@@ -474,7 +474,7 @@ Welcome to Hoto's Hideout https://www.twitch.tv/hotokuken[Twitch] SFX wiki! The 
 !proudnohappyyes
 !standaside
 
-**Warhammer 40K Sound Clips**
+**Warhammer 40K Sound Clips - NEWLY ADDED SFX**
 
 !armorapproaching
 !attacking
