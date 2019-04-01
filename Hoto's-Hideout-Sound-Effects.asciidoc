@@ -144,6 +144,7 @@ Welcome to Hoto's Hideout https://www.twitch.tv/hotokuken[Twitch] SFX wiki! The 
 !bigguns
 !bitchgonnapay
 !diebitch
+**!deadasdisco**
 !edisdead
 !gooddaytodie
 !gtho
@@ -152,6 +153,7 @@ Welcome to Hoto's Hideout https://www.twitch.tv/hotokuken[Twitch] SFX wiki! The 
 !mygunisbigger
 !pissedoff
 !pussy
+**!pussy2**
 !rip
 !sexrobot
 !sob
@@ -227,12 +229,16 @@ Welcome to Hoto's Hideout https://www.twitch.tv/hotokuken[Twitch] SFX wiki! The 
 !aintcheating
 !aintfunny
 !approval
+**!backshot**
 !badass
 !badfeeling
 !beautysleep
+**!betrayal**
+**!betrayed**
 !bigasstitties
 !bootysweat
 !brains
+**!bubblegum**
 !bustincaps
 !claymore
 !cocksucker
@@ -258,14 +264,17 @@ Welcome to Hoto's Hideout https://www.twitch.tv/hotokuken[Twitch] SFX wiki! The 
 !fullretard
 !fullretard2
 !fullretard3
+**!gentleman**
 !giantshit
 !goforhelp
 !goodmorning
 !goodmorning2
 !gotapenny
 !hardfighting
+**!helpme**
 !helookgoodtome
 !hesdead
+**!hesdeadjim**
 !holdmydick
 !holdup
 !hotinafrica
@@ -278,9 +287,12 @@ Welcome to Hoto's Hideout https://www.twitch.tv/hotokuken[Twitch] SFX wiki! The 
 !imgood
 !imsorry
 !innocent
+**!insult**
 !investigation
+**!itslate**
 !juiceem
 !laugh1
+**!livelong**
 !mastersoffate
 !nationaltreasure
 !notfunny
@@ -288,8 +300,10 @@ Welcome to Hoto's Hideout https://www.twitch.tv/hotokuken[Twitch] SFX wiki! The 
 !peckerhard
 !playforblood
 !quitlooking
+**!redalert**
 !resolution
 !rockit
+**!runbitchrun**
 !shit
 !skullfuck
 !smoketoomuch
@@ -304,6 +318,7 @@ Welcome to Hoto's Hideout https://www.twitch.tv/hotokuken[Twitch] SFX wiki! The 
 !takethepain
 !tangle
 !team
+**!temptingtarget**
 !thebeast
 !themachine
 !themachine2
@@ -450,6 +465,15 @@ Welcome to Hoto's Hideout https://www.twitch.tv/hotokuken[Twitch] SFX wiki! The 
 !smackhams
 !smackhams2
 
+**NEW - Super Monday Night Combat**
+
+!ilovewhatyoudo
+!ismellvictory
+!mock
+!neverfearassault
+!proudnohappyyes
+!standaside
+
 **Warhammer 40K Sound Clips**
 
 !armorapproaching
@@ -470,6 +494,7 @@ Welcome to Hoto's Hideout https://www.twitch.tv/hotokuken[Twitch] SFX wiki! The 
 !mekdestroy
 !nextbattle
 !nochance
+**!nosupport**
 !powertodestroy
 !redonez1
 !redonez2
