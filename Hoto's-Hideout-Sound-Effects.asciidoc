@@ -121,7 +121,7 @@ Welcome to Hoto's Hideout https://www.twitch.tv/hotokuken[Twitch] SFX wiki! The 
 !youcandoit
 !zip
 
-**NEW - Dragon Ball Z**
+**Dragon Ball Z**
 
 !blowntobits
 !checkyourscouter
@@ -138,13 +138,13 @@ Welcome to Hoto's Hideout https://www.twitch.tv/hotokuken[Twitch] SFX wiki! The 
 !stealth
 !stupid2
 
-**Duke Nukem Sound Clips - NEWLY ADDED SFX**
+**Duke Nukem Sound Clips**
 
 !bbb
 !bigguns
 !bitchgonnapay
 !diebitch
-**!deadasdisco**
+!deadasdisco
 !edisdead
 !gooddaytodie
 !gtho
@@ -153,7 +153,7 @@ Welcome to Hoto's Hideout https://www.twitch.tv/hotokuken[Twitch] SFX wiki! The 
 !mygunisbigger
 !pissedoff
 !pussy
-**!pussy2**
+!pussy2
 !rip
 !sexrobot
 !sob
@@ -222,23 +222,23 @@ Welcome to Hoto's Hideout https://www.twitch.tv/hotokuken[Twitch] SFX wiki! The 
 !youkilledmyfather
 !youreserious
 
-**Movie and video sound clips - NEWLY ADDED SFX**
+**Movie and video sound clips**
 
 !10dolla
 !6years
 !aintcheating
 !aintfunny
 !approval
-**!backshot**
+!backshot
 !badass
 !badfeeling
 !beautysleep
-**!betrayal**
-**!betrayed**
+!betrayal
+!betrayed
 !bigasstitties
 !bootysweat
 !brains
-**!bubblegum**
+!bubblegum
 !bustincaps
 !claymore
 !cocksucker
@@ -264,17 +264,17 @@ Welcome to Hoto's Hideout https://www.twitch.tv/hotokuken[Twitch] SFX wiki! The 
 !fullretard
 !fullretard2
 !fullretard3
-**!gentleman**
+!gentleman
 !giantshit
 !goforhelp
 !goodmorning
 !goodmorning2
 !gotapenny
 !hardfighting
-**!helpme**
+!helpme
 !helookgoodtome
 !hesdead
-**!hesdeadjim**
+!hesdeadjim
 !holdmydick
 !holdup
 !hotinafrica
@@ -287,12 +287,12 @@ Welcome to Hoto's Hideout https://www.twitch.tv/hotokuken[Twitch] SFX wiki! The 
 !imgood
 !imsorry
 !innocent
-**!insult**
+!insult
 !investigation
-**!itslate**
+!itslate
 !juiceem
 !laugh1
-**!livelong**
+!livelong
 !mastersoffate
 !nationaltreasure
 !notfunny
@@ -300,10 +300,10 @@ Welcome to Hoto's Hideout https://www.twitch.tv/hotokuken[Twitch] SFX wiki! The 
 !peckerhard
 !playforblood
 !quitlooking
-**!redalert**
+!redalert
 !resolution
 !rockit
-**!runbitchrun**
+!runbitchrun
 !shit
 !skullfuck
 !smoketoomuch
@@ -318,7 +318,7 @@ Welcome to Hoto's Hideout https://www.twitch.tv/hotokuken[Twitch] SFX wiki! The 
 !takethepain
 !tangle
 !team
-**!temptingtarget**
+!temptingtarget
 !thebeast
 !themachine
 !themachine2
@@ -343,7 +343,7 @@ Welcome to Hoto's Hideout https://www.twitch.tv/hotokuken[Twitch] SFX wiki! The 
 !youwilldie
 !youwillnotlikeme
 
-**NEW - MechWarrior Online - CPT. Julias**
+**MechWarrior Online - CPT. Julias**
 
 !bigmech
 !cmon
@@ -383,14 +383,31 @@ Welcome to Hoto's Hideout https://www.twitch.tv/hotokuken[Twitch] SFX wiki! The 
 !youlookinatme
 !youthere
 
-**Music Clips**
+**Music Clips - NEW SFX**
 
-!bennyhill
-!goodman
 !allnight
-!sofresh
+**!bennyhill**
+**!carelesswhisper**
+**!celebration**
+**!dickhead**
+**!drift**
+**!elevator1**
+**!elevator2**
 !epicsax
+**!gasgasgas**
+!goodman
+**!imout**
+**!impossible**
+**!isaidhey**
 !money
+**!ohyeah**
+**!psyco**
+**!sex**
+**!sexy**
+!sofresh
+**!tralala**
+**!trololol**
+**!xfiles**
 
 **Robot Chicken Sound Clips**
 
@@ -427,7 +444,7 @@ Welcome to Hoto's Hideout https://www.twitch.tv/hotokuken[Twitch] SFX wiki! The 
 !whoslaughing
 !woah
 
-**NEW - Skeletor**
+**Skeletor**
 
 !atlastiwon
 !blunderingfool
@@ -465,7 +482,7 @@ Welcome to Hoto's Hideout https://www.twitch.tv/hotokuken[Twitch] SFX wiki! The 
 !smackhams
 !smackhams2
 
-**NEW - Super Monday Night Combat**
+**Super Monday Night Combat**
 
 !ilovewhatyoudo
 !ismellvictory
@@ -474,7 +491,7 @@ Welcome to Hoto's Hideout https://www.twitch.tv/hotokuken[Twitch] SFX wiki! The 
 !proudnohappyyes
 !standaside
 
-**Warhammer 40K Sound Clips - NEWLY ADDED SFX**
+**Warhammer 40K Sound Clips**
 
 !armorapproaching
 !attacking
@@ -494,7 +511,7 @@ Welcome to Hoto's Hideout https://www.twitch.tv/hotokuken[Twitch] SFX wiki! The 
 !mekdestroy
 !nextbattle
 !nochance
-**!nosupport**
+!nosupport
 !powertodestroy
 !redonez1
 !redonez2
