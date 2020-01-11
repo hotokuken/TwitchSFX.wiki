@@ -386,7 +386,7 @@ Welcome to Hoto's Hideout https://www.twitch.tv/hotokuken[Twitch] SFX wiki! The 
 **Music Clips - NEW SFX**
 
 !allnight
-**!bennyhill**
+!bennyhill
 **!carelesswhisper**
 **!celebration**
 **!dickhead**
