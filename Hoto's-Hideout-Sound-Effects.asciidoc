@@ -138,8 +138,9 @@ Welcome to Hoto's Hideout https://www.twitch.tv/hotokuken[Twitch] SFX wiki! The 
 !stealth
 !stupid2
 
-**Duke Nukem Sound Clips**
+**Duke Nukem Sound Clips - NEW**
 
+**!ballsofsteel**
 !bbb
 !bigguns
 !bitchgonnapay
@@ -160,7 +161,7 @@ Welcome to Hoto's Hideout https://www.twitch.tv/hotokuken[Twitch] SFX wiki! The 
 !wastingtime
 !wwo
 
-**Futurama Sound Clips**
+**Futurama Sound Clips - NEW**
 
 !anotherbeer
 !bender
@@ -210,6 +211,7 @@ Welcome to Hoto's Hideout https://www.twitch.tv/hotokuken[Twitch] SFX wiki! The 
 !stampytown
 !stop
 !stupidcorn
+**!takemymoney**
 !tothebeat
 !unstoppable
 !userfriendly
