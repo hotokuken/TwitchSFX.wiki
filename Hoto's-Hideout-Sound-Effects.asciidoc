@@ -1,4 +1,4 @@
-Welcome to Hoto's Hideout https://www.twitch.tv/hotokuken[Twitch] SFX wiki! The following commands are used with the chatbot in my stream! **CURRENT SFX COUNT: 480**
+Welcome to Hoto's Hideout https://www.twitch.tv/hotokuken[Twitch] SFX wiki! The following commands are used with the chatbot in my stream! **CURRENT SFX COUNT: 505**
 
 **Arnold Schwarzenegger Sound Clips**
 
@@ -224,7 +224,7 @@ Welcome to Hoto's Hideout https://www.twitch.tv/hotokuken[Twitch] SFX wiki! The 
 !youkilledmyfather
 !youreserious
 
-**Movie and video sound clips**
+**Movie and video sound clips - NEW**
 
 !10dolla
 !6years
@@ -242,17 +242,24 @@ Welcome to Hoto's Hideout https://www.twitch.tv/hotokuken[Twitch] SFX wiki! The 
 !brains
 !bubblegum
 !bustincaps
+**!clap**
 !claymore
 !cocksucker
 !coward
 !cry
 !deathgrip
+**!denied**
+**!desudesu**
 !dontbeafool
 !donthavetotell
 !dowhatyourtold
+**!dramaend**
 !dropcocks
 !dumpinmyfoxhole
+**!dundundun1**
+**!dundundun2**
 !emotionalpaydirt
+**!eternity**
 !everybodydies
 !excuseme
 !eyeballin
@@ -273,18 +280,22 @@ Welcome to Hoto's Hideout https://www.twitch.tv/hotokuken[Twitch] SFX wiki! The 
 !goodmorning2
 !gotapenny
 !hardfighting
+**!headshot**
+**!hellyeah**
 !helpme
 !helookgoodtome
 !hesdead
 !hesdeadjim
 !holdmydick
 !holdup
+**!holyshit**
 !hotinafrica
 !hotshit
 !hotshit2
 !howarethosenuts
 !huckleberry
 !humanity
+**!humiliation**
 !illwalk
 !imgood
 !imsorry
@@ -292,13 +303,19 @@ Welcome to Hoto's Hideout https://www.twitch.tv/hotokuken[Twitch] SFX wiki! The 
 !insult
 !investigation
 !itslate
+**!joke**
 !juiceem
 !laugh1
 !livelong
 !mastersoffate
+**!momentslater**
+**!money2**
 !nationaltreasure
+**!nobodycares**
+**!nom**
 !notfunny
 !notgood
+**!ohhellno**
 !peckerhard
 !playforblood
 !quitlooking
@@ -306,7 +323,10 @@ Welcome to Hoto's Hideout https://www.twitch.tv/hotokuken[Twitch] SFX wiki! The 
 !resolution
 !rockit
 !runbitchrun
+**!sad1**
+**!sad2**
 !shit
+**!sitcomlaugh**
 !skullfuck
 !smoketoomuch
 !somemaydie
@@ -314,7 +334,9 @@ Welcome to Hoto's Hideout https://www.twitch.tv/hotokuken[Twitch] SFX wiki! The 
 !sorryass
 !stayaway
 !stopwhispering
+**!suck**
 !superlifer
+**!suprisemf**
 !swingingdick
 !takeiteasy
 !takethepain
@@ -341,6 +363,7 @@ Welcome to Hoto's Hideout https://www.twitch.tv/hotokuken[Twitch] SFX wiki! The 
 !wildman
 !worthless
 !wouldbewarriors
+**!wtf**
 !yesssgt
 !youwilldie
 !youwillnotlikeme
